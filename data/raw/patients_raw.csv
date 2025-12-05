@@ -1,0 +1,6 @@
+patient_id,first_name,last_name,gender,birth_date
+P001,Alice,Nguyen,F,1980-04-12
+P002,Bob,Garcia,M,1972-11-03
+P003,Carol,Lee,F,1990-01-25
+P004,David,Patel,M,1965-07-19
+P005,Emma,Chen,F,1985-09-30

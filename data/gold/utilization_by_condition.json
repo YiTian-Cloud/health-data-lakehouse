@@ -1,0 +1,26 @@
+[
+  {
+    "condition":"Asthma",
+    "encounter_count":1,
+    "total_claim_amount":200,
+    "avg_claim_amount":200.0
+  },
+  {
+    "condition":"Diabetes",
+    "encounter_count":3,
+    "total_claim_amount":5560,
+    "avg_claim_amount":1853.3333333333
+  },
+  {
+    "condition":"Heart Failure",
+    "encounter_count":1,
+    "total_claim_amount":4000,
+    "avg_claim_amount":4000.0
+  },
+  {
+    "condition":"Hypertension",
+    "encounter_count":3,
+    "total_claim_amount":1270,
+    "avg_claim_amount":423.3333333333
+  }
+]

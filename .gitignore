@@ -1,0 +1,26 @@
+# Python venv
+.venv/
+env/
+venv/
+
+# Node.js
+node_modules/
+**/node_modules/
+
+# Spark / Parquet / Delta outputs
+lakehouse/bronze/
+lakehouse/silver/
+lakehouse/gold/
+spark-warehouse/
+derby.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs / caches
+*.log
+__pycache__/
+.pytest_cache/
